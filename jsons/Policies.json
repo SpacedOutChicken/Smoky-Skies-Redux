@@ -2,14 +2,12 @@
 	{
 		"name": "Labor",
 		"era": "Ancient era",
-		"uniques": ["Free Social Policy"],
 		"policies": [
 			{
 				"name": "United Front",
 				"uniques": [
 					"[+10]% Production when constructing [All] wonders [in all cities]",
-					"[Settler] units gain the [Plus One] promotion <hidden from users>",
-					"Comment [Cities start with one extra population when founded]"
+					"[+1] population [in this city] <upon founding a city>"
 				],
 				"row": 1,
 				"column": 2
@@ -49,7 +47,6 @@
 	{
 		"name": "Culture",
 		"era": "Ancient era",
-		"uniques": ["Free Social Policy"],
 		"policies": [
 			{
 				"name": "Mandate Of Heaven",
@@ -92,7 +89,6 @@
 	{
 		"name": "Industry",
 		"era": "Ancient era",
-		"uniques": ["Free Social Policy"],
 		"policies": [
 			{
 				"name": "Socialism",
@@ -121,7 +117,15 @@
 			},
 			{
 				"name": "Fascism",
-				"uniques": ["[100]% [Strategic] resource production","[+2] Movement <for [Great General] units>"],
+				"uniques": [
+					"[100]% [Horses] resource production",
+					"[100]% [Iron] resource production",
+					"[100]% [Coal] resource production",
+					"[100]% [Oil] resource production",
+					"[100]% [Luboric] resource production",
+					"[100]% [Aetherium] resource production",
+					"[+2] Movement <for [Great General] units>"
+				],
 				"requires": ["Planned Economy"],
 				"row": 3,
 				"column": 3
@@ -134,7 +138,6 @@
 	{
 		"name": "Commerce",
 		"era": "Ancient era",
-		"uniques": ["Free Social Policy"],
 		"policies": [
 			{
 				"name": "Trade Unions",
@@ -177,7 +180,6 @@
 	{
 		"name": "Military",
 		"era": "Ancient era",
-		"uniques": ["Free Social Policy"],
 		"policies": [
 			{
 				"name": "Discipline",

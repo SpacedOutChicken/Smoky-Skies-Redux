@@ -1,14 +1,14 @@
 [
 	{
-        "name": "Honorable",
-        "victoryScreenHeader": "Build the 5 Honourable Titles\nto win!",
-        "milestones": ["Build [Defender of Progress]","Build [Grand Philanthropist]","Build [Captain of Industry]","Build [Lord of Refinement]","Build [Defender of Progress]"],
+        "name": "Honourable",
+        "victoryScreenHeader": "Earn and hold 3 of 5 Honourable Titles for 5 turns to win!",
+        "milestones": ["Have at least [5] [Honour]", "Have at least [3] [[Honourable Title] Buildings]"],
         "victoryString": "You have achieved victory through the magnificence of your honourable titles. Your civilization's greatness has astounded the world! Its magnificence will forever be remembered in futures yet to come.",
         "defeatString": "You have been defeated. Your civilization has been overwhelmed by its many foes. But your people do not despair, for they know that one day you shall return - and lead them forward to victory!"
     },
     {
         "name": "Domination",
-        "victoryScreenHeader": "Destroy all enemies\nto win!",
+        "victoryScreenHeader": "Destroy all enemies to win!",
         "milestones": ["Destroy all players"],
         "victoryString": "The world has been convulsed by war. Many great and powerful civilizations have fallen, but you have survived - and emerged victorious! The world will long remember your glorious triumph!",
         "defeatString": "You have been defeated. Your civilization has been overwhelmed by its many foes. But your people do not despair, for they know that one day you shall return - and lead them forward to victory!"

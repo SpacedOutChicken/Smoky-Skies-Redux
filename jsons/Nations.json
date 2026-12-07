@@ -9,7 +9,7 @@
 		"leaderName": "Cyrus Rotheram",
 		"adjective": ["Eruch"],
 		
-		"startIntroPart1": "The Eruch Empire began as a series of impassioned debates between long established noble families about the growing chaos in the world and what could be done to stop it. The debates soon reached a critical mass for action, fueled by the nobles’ fear of an uncertain future as well as their desire to protect their wealth. A secret council was formed, drawing on the leadership and military prowess that had been their inheritance from previous generations. It mobilized a small but well-equipped army. With it, the nobles carved out a large territory that would become the core of Eruch, and seceded from the old kingdoms.",
+		"startIntroPart1": "The Eruch Empire began as a series of impassioned debates between long established noble families about the growing chaos in the world and what could be done to stop it. The debates soon reached a critical mass for action, fueled by the nobles' fear of an uncertain future as well as their desire to protect their wealth. A secret council was formed, drawing on the leadership and military prowess that had been their inheritance from previous generations. It mobilized a small but well-equipped army. With it, the nobles carved out a large territory that would become the core of Eruch, and seceded from the old kingdoms.",
 		"startIntroPart2": "Outwardly, leaders of Eruch profess the glories of civilized life, and seek to spread their ways to the ends of the earth. They act as gentlemen in diplomatic affairs, but always have a rigid structure of military might ready to respond at their first call.",
 		"declaringWar": "I'm afraid I must take by force what is mine and what is yours as well... Hopefully you will show yourself to be a worthy opponent.",
 		"attacked": "Ah, ah! Well, I cannot argue with your decision, but I believe you have made a grave mistake.",
@@ -21,7 +21,9 @@
 		"outerColor": [81,0,9],
 		"innerColor": [255,120,0],
 		"uniqueName": "Tireless Watch",
-		"uniques": ["[+2] Movement <for [Airship] units>"],
+		"uniques": [
+			"[+2] Movement <for [Airship] units>"
+		],
 		"cities": ["Berlin","Hamburg","Munich","Cologne","Frankfurt","Essen","Dortmund","Stuttgart","Dusseldorf","Bremen",
 			"Hannover","Duisburg","Leipzig","Dresden","Bonn","Bochum","Bielefeld","Karlsruhe","Gelsenkirchen","Wiesbaden",
 			"Munster","Rostok","Chemnitz","Braunschweig","Halle","Mönchengladbach","Kiel","Wuppertal","Freiburg","Hagen",
@@ -47,7 +49,9 @@
 		"outerColor": [213,166,120],
 		"innerColor": [43,79,83],
 		"uniqueName": "New World Order",
-		"uniques": ["[-10]% Culture cost of adopting new Policies"],
+		"uniques": [
+			"[-10]% Culture cost of adopting new Policies"
+		],
 		"cities": ["Paris","Orleans","Lyon","Troyes","Tours","Marseille","Chartres","Avignon","Rouen","Grenoble",
 			"Dijon","Amiens","Cherbourg","Poitiers","Toulouse","Bayonne","Strasbourg","Brest","Bordeaux","Rennes",
 			"Nice","Saint Etienne","Nantes","Reims","Le Mans","Montpellier","Limoges","Nancy","Lille","Caen","Toulon",
@@ -60,7 +64,7 @@
 		"adjective": ["Orlin"],
 	
 		"startIntroPart1": "The steady advance of science brought great changes to the processes by which products were manufactured, transported, and sold. Many otherwise shrewd businessmen could not contend with the changes and faded away, leaving room for the more adaptable. Orlin had no political existence when it began, and no desire for empire. It was a collection of ambitious industrialist that banded together for mutual benefit. They parceled out markets like territories, and together came to dominate industries throughout the old kingdoms.",
-		"startIntroPart2": "When the kingdoms began to fade, the Orlin tycoons clashed in a contest for power. They encroached on each other’s ventures, and delved into blackmail and assassination. A tight oligarchy emerged which controlled nearly all the means of production. With their industrial capacity, and the riches it brought, they formally entered the world stage as an empire.",
+		"startIntroPart2": "When the kingdoms began to fade, the Orlin tycoons clashed in a contest for power. They encroached on each other's ventures, and delved into blackmail and assassination. A tight oligarchy emerged which controlled nearly all the means of production. With their industrial capacity, and the riches it brought, they formally entered the world stage as an empire.",
 		"declaringWar": "I'm afraid I must take by force what is mine and what is yours as well... Hopefully you will show yourself to be a worthy opponent.",
 		"attacked": "Ah, ah! Well, I cannot argue with your decision, but I believe you have made a grave mistake.",
 		"defeated": "You, sir, are a scoundrel. Go ahead and take our factories, but know that, in your hands, the world will never know true greatness under industry.",
@@ -71,7 +75,10 @@
 		"outerColor": [150,150,150],
 		"innerColor": [60,60,60],
 		"uniqueName": "Optimized Extractors",
-		"uniques": ["[+1 Production] from every [Strategic resource]","[+100]% [Luboric] resource production"],
+		"uniques": [
+			"[+1 Production] from every [Strategic resource]",
+			"[+100]% [Luboric] resource production"
+		],
 		"cities": ["Moscow","St. Petersburg","Novgorod","Rostov","Yaroslavl","Yekaterinburg","Yakutsk","Vladivostok","Smolensk","Orenburg",
 			"Krasnoyarsk","Khabarovsk","Bryansk","Tver","Novosibirsk","Magadan","Murmansk","Irkutsk","Chita","Samara",
 			"Arkhangelsk","Chelyabinsk","Tobolsk","Vologda","Omsk","Astrakhan","Kursk","Saratov","Tula","Vladimir","Perm",
@@ -95,7 +102,10 @@
 		"outerColor": [236,178,0],
 		"innerColor": [0,0,0],
 		"uniqueName": "Frontier Markets",
-		"uniques": ["[+1 Gold] from every [Strategic resource]","[+100]% [Aetherium] resource production"],
+		"uniques": [
+			"[+1 Gold] from every [Strategic resource]",
+			"[+100]% [Aetherium] resource production"
+		],
 		"cities": ["London","York","Nottingham","Hastings","Canterbury","Coventry","Warwick","Newcastle","Oxford","Liverpool",
 			"Dover","Brighton","Norwich","Leeds","Reading","Birmingham","Richmond","Exeter","Cambridge","Gloucester",
 			"Manchester","Bristol","Leicester","Carlisle","Ipswich","Portsmouth","Berwick","Bath","Mumbles","Southampton",
@@ -119,7 +129,9 @@
 		"outerColor": [27,53,63],
 		"innerColor": [213,249,255],
 		"uniqueName": "Inventor's Guild",
-		"uniques": ["[+25]% Production towards any buildings that already exist in the Capital"],
+		"uniques": [
+			"[+25]% Production towards any buildings that already exist in the Capital"
+		],
 		"cities": ["Stockholm","Sigtuna","Helsinki","Birka","Uppsala","Turku","Linköping","Lund","Espoo","Malmö","Vantaa","Visby","Strängnäs",
 			"Tampere","Skara","Lödöse","Oulu","Växjö","Jyväskylä","Gothenburg","Örebro","Lahti","Helsingborg","Jönköping","Kuopio",
 			"Norrköping","Sundsvall","Kouvola","Karlstad","Umeå","Pori","Ystad","Paviken","Vaasa"],
@@ -358,7 +370,6 @@
 	},
 	{
 		"name": "Lhasa",
-		"translatedName": "Lhasa",
 		"adjective": ["tibetano"],
 		"cityStateType": "Cultured",
 		"declaringWar": "You leave us no choice. War it must be.",
@@ -370,7 +381,6 @@
 	},
 	{
 		"name": "Vancouver",
-		"translatedName": "Vancouver",
 		"adjective": ["Vancouverite"],
 		"cityStateType": "Maritime",
 		"declaringWar": "In responding to the unstinting malignancy that has heretofore defined your relationship with Canada, we can have no recourse but war!",

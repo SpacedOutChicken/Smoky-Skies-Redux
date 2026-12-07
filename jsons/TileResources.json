@@ -148,7 +148,7 @@
 		"terrainsCanBeFoundOn": ["Desert","Coast","Tundra","Snow","Marsh","Jungle"],
 		"production": 1,
 		"improvedBy": ["Oil well", "Offshore Platform"],
-		"improvementStats": {"production": 3},
+		"improvementStats": {"production": 1},
 		"uniques": ["Deposits in [Coast] tiles always provide [4] resources",
 					"Guaranteed with Strategic Balance resource option",
 					"Generated with weight [65] <in [Marsh] tiles> <in tiles without [Hill]>",
@@ -185,7 +185,7 @@
 		"name": "Luboric",
 		"resourceType": "Strategic",
 		"revealedBy": "Eruptives",
-		"terrainsCanBeFoundOn": ["Plains","Desert","Tundra","Hill","Snow","Desert","Marsh","Grassland"],
+		"terrainsCanBeFoundOn": ["Plains","Desert","Tundra","Hill","Snow","Marsh","Grassland"],
 		"production": 1,
 		"improvement": "Mine",
 		"improvementStats": {"production": 1},
@@ -496,5 +496,128 @@
 					"Generated near City States with weight [15]",
 					"Doesn't generate naturally <in [{Forest} {Hill}] tiles>",
 					"Doesn't generate naturally <in [{Tundra} {Forest}] tiles>"]
+	},
+
+	// special resources for counting things
+	{
+		"name": "Honour",
+		"resourceType": "Strategic",
+		"uniques": [
+			"Stockpiled",
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Cannot be traded"
+		]
+	},
+	{
+		"name": "Modern Unit Counter",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Cannot be traded",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Landship Achieved",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Cannot be traded",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Land Leviathan Achieved",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Cannot be traded",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Sky Fortress Achieved",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Cannot be traded",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Production Counter",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Cannot be traded",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Gold Counter",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Stockpiled",
+			"Excluded from map editor",
+			"Cannot be traded",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Defender of Progress Unlocked",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Cannot be traded",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Grand Philanthropist Unlocked",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Cannot be traded",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Captain of Industry Unlocked",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Cannot be traded",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Lord of Refinement Unlocked",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Cannot be traded",
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	{
+		"name": "Master of Wealth Unlocked",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Cannot be traded",
+			"Will not be displayed in Civilopedia"
+		]
 	}
 ]

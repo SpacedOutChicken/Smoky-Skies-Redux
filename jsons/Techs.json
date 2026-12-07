@@ -526,7 +526,8 @@
                         "name": "Landships",
                         "row": 8,
                         "prerequisites": ["Propulsion", "Eruptives"],
-                        "quote": "'The defenders had been driven right and left as soon as the prow of this land Ironclad had loomed up over the front of the trench.' - H.G Wells"
+                        "quote": "'The defenders had been driven right and left as soon as the prow of this land Ironclad had loomed up over the front of the trench.' - H.G Wells",
+                        "uniques": ["Provides [1] [Defender of Progress Unlocked] <hidden from users>"]
                   }
             ]     
       },
@@ -541,7 +542,8 @@
                         "name": "Noblesse Oblige",
                         "row": 4,
                         "prerequisites": ["Vertical Integration"],
-                        "quote": "'Virtue is the truest nobility.' - Miguel de Cervantes"
+                        "quote": "'Virtue is the truest nobility.' - Miguel de Cervantes",
+                        "uniques": ["Provides [1] [Grand Philanthropist Unlocked] <hidden from users>"]
                   },
                   {
                         "name": "Airships",
@@ -580,7 +582,8 @@
                         "name": "Automata",
                         "row": 6,
                         "prerequisites": ["Airships"],
-                        "quote": "'Civilization advances by extending the number of important operations which we can perform without thinking about them.' - Alfred North Whitehead"
+                        "quote": "'Civilization advances by extending the number of important operations which we can perform without thinking about them.' - Alfred North Whitehead",
+                        "uniques": ["Provides [1] [Captain of Industry Unlocked] <hidden from users>"]
                   },
                   {
                         "name": "Uranography",
@@ -646,13 +649,15 @@
                         "name": "Technocracy",
                         "row": 5,
                         "prerequisites": ["Radio","Robotics"],
-                        "quote": "'A government of reason is better than one of force.' - Thomas Jefferson"
+                        "quote": "'A government of reason is better than one of force.' - Thomas Jefferson",
+                        "uniques": ["Provides [1] [Lord of Refinement Unlocked] <hidden from users>"]
                   },
                   {
                         "name": "Perpetual Motion",
                         "row": 7,
                         "prerequisites": ["Subterranean Exploration","Robotics","Sky Fortress"],
-                        "quote": "'Give me a place to stand and a lever long enough, and I shall move the world.' - Archimedes"
+                        "quote": "'Give me a place to stand and a lever long enough, and I shall move the world.' - Archimedes",
+                        "uniques": ["Provides [1] [Master of Wealth Unlocked] <hidden from users>"]
                   }
             ]
       },

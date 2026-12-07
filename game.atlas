@@ -104,91 +104,91 @@ BuildingIcons/Grandstand
   index: -1
 BuildingIcons/Inventor's Hall
   rotate: false
-  xy: 112, 167
+  xy: 220, 275
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Lord of Refinement
   rotate: false
-  xy: 328, 275
+  xy: 328, 167
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Luboric Factory
   rotate: false
-  xy: 328, 167
+  xy: 436, 275
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Luboric Refinery
   rotate: false
-  xy: 436, 275
+  xy: 436, 167
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Master of Wealth
   rotate: false
-  xy: 436, 167
+  xy: 544, 275
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Patent Office
   rotate: false
-  xy: 544, 167
+  xy: 652, 275
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Perpetual Motion Engine
   rotate: false
-  xy: 652, 275
+  xy: 652, 167
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Philanthroporium
   rotate: false
-  xy: 652, 167
+  xy: 760, 275
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Subterranean Colony
   rotate: false
-  xy: 868, 275
+  xy: 868, 167
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Subterranean Outpost
   rotate: false
-  xy: 868, 167
+  xy: 976, 275
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Tesla Coil
   rotate: false
-  xy: 976, 275
+  xy: 976, 167
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Torus Dynamo
   rotate: false
-  xy: 976, 167
+  xy: 1084, 275
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Trade College
   rotate: false
-  xy: 1084, 275
+  xy: 1084, 167
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -209,21 +209,21 @@ NationIcons/Eruch
   index: -1
 NationIcons/Orlin
   rotate: false
-  xy: 544, 275
+  xy: 544, 167
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Pulias
   rotate: false
-  xy: 760, 275
+  xy: 760, 167
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Vedria
   rotate: false
-  xy: 1084, 167
+  xy: 1192, 275
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -251,14 +251,14 @@ PolicyBranchIcons/Labor
   index: -1
 PolicyBranchIcons/Military
   rotate: false
-  xy: 1192, 325
+  xy: 1192, 217
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Religious Tolerance
   rotate: false
-  xy: 278, 109
+  xy: 1300, 325
   size: 48, 50
   orig: 48, 50
   offset: 0, 0
@@ -266,6 +266,13 @@ PolicyIcons/Religious Tolerance
 ResourceIcons/Aetherium
   rotate: false
   xy: 4, 170
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Honour
+  rotate: false
+  xy: 112, 167
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -454,21 +461,21 @@ TileSets/FantasyHex/Tiles/City center-Airship era
   index: -1
 TileSets/FantasyHex/Tiles/City center-Future era
   rotate: false
-  xy: 1192, 283
+  xy: 278, 125
   size: 32, 34
   orig: 32, 34
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/City center-Steam era
   rotate: false
-  xy: 1250, 342
+  xy: 1192, 176
   size: 32, 33
   orig: 32, 33
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Luboric
   rotate: false
-  xy: 1370, 347
+  xy: 398, 131
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
@@ -489,70 +496,70 @@ TileSets/FantasyHex/Units/EmbarkedUnit-Airship
   index: -1
 TileSets/FantasyHex/Units/EmbarkedUnit-Civilian
   rotate: false
-  xy: 334, 131
+  xy: 1250, 239
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/EmbarkedUnit-Military
   rotate: false
-  xy: 1192, 247
+  xy: 1300, 289
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/EmbarkedUnit-Settler
   rotate: false
-  xy: 1290, 347
+  xy: 1356, 347
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/EmbarkedUnit-Sky Fortress
   rotate: false
-  xy: 1192, 199
+  xy: 318, 119
   size: 32, 40
   orig: 32, 40
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Sky Fortress
   rotate: false
-  xy: 1192, 199
+  xy: 318, 119
   size: 32, 40
   orig: 32, 40
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Land Ironclad
   rotate: false
-  xy: 374, 131
+  xy: 1396, 347
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Land Leviathan
   rotate: false
-  xy: 1330, 347
+  xy: 358, 131
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Landship
   rotate: false
-  xy: 414, 131
+  xy: 1436, 347
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Settler
   rotate: false
-  xy: 454, 131
+  xy: 1476, 347
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Worker
   rotate: false
-  xy: 1410, 347
+  xy: 438, 131
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
@@ -573,21 +580,21 @@ UnitIcons/Flyer
   index: -1
 UnitIcons/Land Ironclad
   rotate: false
-  xy: 220, 275
+  xy: 220, 167
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Land Leviathan
   rotate: false
-  xy: 220, 167
+  xy: 328, 275
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Sky Fortress
   rotate: false
-  xy: 760, 167
+  xy: 868, 275
   size: 100, 100
   orig: 100, 100
   offset: 0, 0

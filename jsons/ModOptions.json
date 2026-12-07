@@ -2,6 +2,9 @@
     "isBaseRuleset": true,
     "uniques": [
         "Disable religion",
-        "Can trade civilization introductions for [100] Gold"
+        "Can trade civilization introductions for [100] Gold",
+        "Suppress warning [*is both granted free and could possibly be removed by triggers*]",
+        //"Suppress warning [*not found in Unciv's unique types*]",
+        "Suppress warning [*may cause translation problems*]"
     ]
 }

@@ -2,27 +2,70 @@
     "name": "Global uniques",
     "uniques": [
         "Requires establishing embassies to conduct advanced diplomacy",
-        "[-75]% growth [in all cities] <when between [-10] and [0] [Happiness]>",
+        "[-75]% growth [in all cities] <when between [-10] and [-1] [Happiness]>",
         "Nullifies Growth [in all cities] <when below [-10] [Happiness]>",
         "[-50]% [Production] [in all cities] <when below [-10] [Happiness]>",
         "[-33]% Strength <for [All] units> <when below [-10] [Happiness]>",
         "Cannot build [Settler] units <when below [-10] [Happiness]>",
         "Rebel units may spawn <when below [-20] [Happiness]>",
 
-        "[-1] Sight <for [Embarked] units>"
+        "[-1] Sight <for [Embarked] units>",
 
-        // TODO: Implement the uniques below
-        // "[+20]% [Culture] [in all cities] <during a golden age>",
-        // "[+20]% [Production] [in all cities] <during a golden age>",
+        "Notified of new Barbarian encampments",
 
-        // "[+10]% growth [in all cities] <during We Love The King Day>",
+        // starting policies
+        "Adopt [Labor]",
+        "Adopt [Culture]",
+        "Adopt [Industry]",
+        "Adopt [Commerce]",
+        "Adopt [Military]",
 
-        // "Nullifies All Yield <while is in resistance>",
+        // Honourable Victory
 
-        // "[-25]% [Science] [in pupetted cities]" -- Imo cityFilters should ideally become conditionals anyway
-        // "[-25]% [Culture] [in pupetted cities]"
+        // Defender of Progress
+        "Provides [1] [Landship Achieved] <for [Major] Civilizations> <when number of [[Landship] Units] is more than [0]> <hidden from users>",
+        "Provides [1] [Land Leviathan Achieved] <for [Major] Civilizations> <when number of [[Land Leviathan] Units] is more than [0]> <hidden from users>",
+        "Provides [1] [Modern Unit Counter] <for [Major] Civilizations> <for every [[Land Ironclad] Units]> <when number of [[Landship Achieved] resource of [Major] Civilizations] is less than [1]> <when number of [[Land Leviathan Achieved] resource of [Major] Civilizations] is less than [1]> <hidden from users>",
+        "Provides [1] [Modern Unit Counter] <for [Major] Civilizations> <for every [[Landship] Units]> <when number of [[Land Leviathan Achieved] resource of [Major] Civilizations] is less than [1]> <hidden from users>",
+        "Provides [1] [Modern Unit Counter] <for [Major] Civilizations> <for every [[Land Leviathan] Units]> <hidden from users>",
 
-        // "[+20]% [Production] [in cities connected via railroad]"
-        // something something unit supply
+        "Provides [1] [Sky Fortress Achieved] <for [Major] Civilizations> <when number of [[Sky Fortress] Units] is more than [0]> <hidden from users>",
+        "Provides [1] [Modern Unit Counter] <for [Major] Civilizations> <for every [[Airship] Units]> <when number of [[Sky Fortress Achieved] resource of [Major] Civilizations] is less than [1]> <hidden from users>",
+        "Provides [1] [Modern Unit Counter] <for [Major] Civilizations> <for every [[Sky Fortress] Units]> <hidden from users>",
+
+        "Remove [Defender of Progress] [in all cities] <for [Major] Civilizations> <upon turn start> <when number of [Modern Unit Counter] is less than [ceil([[Modern Unit Counter] resource of [Major] Civilizations] / [Remaining [Major] Civilizations])]> <hidden from users>",
+        "Gain a free [Defender of Progress] [in capital] <for [Major] Civilizations> <upon turn start> <when number of [Modern Unit Counter] is more than [floor([[Modern Unit Counter] resource of [Major] Civilizations] / [Remaining [Major] Civilizations])]> <when number of [[Defender of Progress Unlocked] resource of [Major] Civilizations] is more than [0]> <if [Defender of Progress] is not constructed by anybody> <hidden from users>",
+        "Remove [Defender of Progress] [in all cities] <for [Major] Civilizations> <upon turn end> <when number of [Modern Unit Counter] is less than [ceil([[Modern Unit Counter] resource of [Major] Civilizations] / [Remaining [Major] Civilizations])]> <hidden from users>",
+
+        // Grand Philanthropist
+        "Remove [Grand Philanthropist] [in all cities] <for [Major] Civilizations> <upon turn start> <when number of [[{non-[Honourable Title]} {Wonder}] Buildings] is less than [ceil([[{non-[Honourable Title]} {Wonder}] Buildings by [Major] Civilizations] / [Remaining [Major] Civilizations])]> <hidden from users>",
+        "Gain a free [Grand Philanthropist] [in capital] <for [Major] Civilizations> <upon turn start> <when number of [[{non-[Honourable Title]} {Wonder}] Buildings] is more than [floor([[{non-[Honourable Title]} {Wonder}] Buildings by [Major] Civilizations] / [Remaining [Major] Civilizations])]> <when number of [[Grand Philanthropist Unlocked] resource of [Major] Civilizations] is more than [0]> <if [Grand Philanthropist] is not constructed by anybody> <hidden from users>",
+        "Remove [Grand Philanthropist] [in all cities] <for [Major] Civilizations> <upon turn end> <when number of [[{non-[Honourable Title]} {Wonder}] Buildings] is less than [ceil([[{non-[Honourable Title]} {Wonder}] Buildings by [Major] Civilizations] / [Remaining [Major] Civilizations])]> <hidden from users>",
+
+        // Captain of Industry
+        "Provides [1] [Production Counter] <for every [ceil([[Production] Per Turn] / [[non-[Resisting]] Cities])]> <hidden from users>",
+
+        "Remove [Captain of Industry] [in all cities] <for [Major] Civilizations> <upon turn start> <when number of [Production Counter] is less than [ceil([[Production Counter] resource of [Major] Civilizations] / [Remaining [Major] Civilizations])]> <hidden from users>",
+        "Gain a free [Captain of Industry] [in capital] <for [Major] Civilizations> <upon turn start> <when number of [Production Counter] is more than [floor([[Production Counter] resource of [Major] Civilizations] / [Remaining [Major] Civilizations])]> <when number of [[Captain of Industry Unlocked] resource of [Major] Civilizations] is more than [0]> <if [Captain of Industry] is not constructed by anybody> <hidden from users>",
+        "Remove [Captain of Industry] [in all cities] <for [Major] Civilizations> <upon turn end> <when number of [Production Counter] is less than [ceil([[Production Counter] resource of [Major] Civilizations] / [Remaining [Major] Civilizations])]> <hidden from users>",
+
+        // Lord of Refinement
+        "Remove [Lord of Refinement] [in all cities] <for [Major] Civilizations> <upon turn start> <when number of [Adopted [All] Policies] is less than [ceil([Adopted [All] Policies by [Major] Civilizations] / [Remaining [Major] Civilizations])]> <hidden from users>",
+        "Gain a free [Lord of Refinement] [in capital] <for [Major] Civilizations> <upon turn start> <when number of [Adopted [All] Policies] is more than [floor([Adopted [All] Policies by [Major] Civilizations] / [Remaining [Major] Civilizations])]> <when number of [[Lord of Refinement Unlocked] resource of [Major] Civilizations] is more than [0]> <if [Lord of Refinement] is not constructed by anybody> <hidden from users>",
+        "Remove [Lord of Refinement] [in all cities] <for [Major] Civilizations> <upon turn end> <when number of [Adopted [All] Policies] is less than [ceil([Adopted [All] Policies by [Major] Civilizations] / [Remaining [Major] Civilizations])]> <hidden from users>", 
+        
+        // Master of Wealth
+        "Provides [1] [Gold Counter] <for every [[Gold] Per Turn]> <hidden from users>",
+
+        "Remove [Master of Wealth] [in all cities] <for [Major] Civilizations> <upon turn start> <when number of [Gold Counter] is less than [ceil([[Gold Counter] resource of [Major] Civilizations] / [Remaining [Major] Civilizations])]> <hidden from users>",
+        "Gain a free [Master of Wealth] [in capital] <for [Major] Civilizations> <upon turn start> <when number of [Gold Counter] is more than [floor([[Gold Counter] resource of [Major] Civilizations] / [Remaining [Major] Civilizations])]> <when number of [[Master of Wealth Unlocked] resource of [Major] Civilizations] is more than [0]> <if [Master of Wealth] is not constructed by anybody> <hidden from users>",
+        "Remove [Master of Wealth] [in all cities] <for [Major] Civilizations> <upon turn end> <when number of [Gold Counter] is less than [ceil([[Gold Counter] resource of [Major] Civilizations] / [Remaining [Major] Civilizations])]> <hidden from users>",
+
+        
+        
+        // adding up honor
+        "Set [Honour] to [0] <upon turn start> <when number of [[Honourable Title] Buildings] is less than [3]>",
+        "Set [Honour] to [0] <upon turn end> <when number of [[Honourable Title] Buildings] is less than [3]>",
+        "Provides [1] [Honour] <when number of [[Honourable Title] Buildings] is more than [2]>"
     ]
 }

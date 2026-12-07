@@ -3,72 +3,73 @@
 
     {
 		"name": "Defender of Progress",
-		"cost": 1500,
+        "isWonder": true,
+        "requiredTech": "Landships",
 		"uniques": [
             "Honourable Title",
             "Triggers a global alert upon completion",
-            "Only available <if [Arsenal] is constructed in all [non-[Puppeted]] cities>",
-            "Limited to [1] per Civilization",
-            "Cannot be purchased",
-            "Unsellable",
-            "Only available <when [Honorable] Victory is enabled>",
-            "Never destroyed when the city is captured"
-        ]
+            "Unbuildable",
+            "Only available <when [Honourable] Victory is enabled>",
+            "Moves to new capital when capital changes",
+            "Cannot be purchased"
+        ],
+        "quote": "To earn this title, you must have the most modern units."
     },
     {
 		"name": "Grand Philanthropist",
-		"cost": 1500,
+        "isWonder": true,
+        "requiredTech": "Noblesse Oblige",
+		"uniques": [
+            "Honourable Title",
+            "Triggers a global alert upon completion",
+            "Unbuildable",
+            "Only available <when [Honourable] Victory is enabled>",
+            "Moves to new capital when capital changes",
+            "Cannot be purchased"
+        ],
+        "quote": "To earn this title, you must have the most Wonders."
+    },
+    {
+		"name": "Captain of Industry",
+        "isWonder": true,
+        "requiredTech": "Automata",
+		"uniques": [
+            "Honourable Title",
+            "Triggers a global alert upon completion",
+            "Unbuildable",
+            "Only available <when [Honourable] Victory is enabled>",
+            "Moves to new capital when capital changes",
+            "Cannot be purchased"
+        ],
+        "quote": "To earn this tile, you must have the highest average Production."
+    },    
+    {
+		"name": "Lord of Refinement",
+        "isWonder": true,
         "requiredTech": "Technocracy",
 		"uniques": [
             "Honourable Title",
             "Triggers a global alert upon completion",
-            "Limited to [1] per Civilization",
-            "Cannot be purchased",
-            "Unsellable",
-            "Only available <when [Honorable] Victory is enabled>",
-            "Never destroyed when the city is captured"
-        ]
-    },
-    {
-		"name": "Captain of Industry",
-		"cost": 1500,
-		"uniques": [
-            "Honourable Title",
-            "Only available <if [Factory] is constructed in at least [3] of [non-[Puppeted]] cities>",
-            "Triggers a global alert upon completion",
-            "Limited to [1] per Civilization",
-            "Cannot be purchased",
-            "Unsellable",
-            "Only available <when [Honorable] Victory is enabled>",
-            "Never destroyed when the city is captured"
-        ]
-    },    
-    {
-		"name": "Lord of Refinement",
-		"cost": 2000,
-		"uniques": [
-            "Honourable Title",
-            "Unavailable <when number of [Completed Policy branches] is less than [5]>",
-            "Triggers a global alert upon completion",
-            "Limited to [1] per Civilization",
-            "Cannot be purchased",
-            "Unsellable",
-            "May buy [Master of Wealth] buildings for [10000] [Gold] [in all cities]",
-            "Only available <when [Honorable] Victory is enabled>",
-            "Never destroyed when the city is captured"
-        ]
+            "Unbuildable",
+            "Only available <when [Honourable] Victory is enabled>",
+            "Moves to new capital when capital changes",
+            "Cannot be purchased"
+        ],
+        "quote": "To earn this title, you must have adopted the most policies."
     },
     {
 		"name": "Master of Wealth",
+        "isWonder": true,
+        "requiredTech": "Perpetual Motion",
 		"uniques": [
             "Honourable Title",
             "Triggers a global alert upon completion",
-		    "Limited to [1] per Civilization",
             "Unbuildable",
-            "Unsellable",
-            "Only available <when [Honorable] Victory is enabled>",
-            "Never destroyed when the city is captured"
-        ]
+            "Only available <when [Honourable] Victory is enabled>",
+            "Moves to new capital when capital changes",
+            "Cannot be purchased"
+        ],
+        "quote": "To earn this title, you must have the highest gross income."
     },
 
     // Ancient Era
@@ -82,7 +83,7 @@
         "culture": 1,
         "cityStrength": 2,
         "cost": 1,
-        "uniques": ["Indicates the capital city", "Notified of new Barbarian encampments"]
+        "uniques": ["Indicates the capital city"]
     },
     {
 		"name": "Monument",
@@ -477,7 +478,6 @@
         "gold": 4,
         "cost": 500,
         "hurryCostModifier": 25,
-        "maintenance": 0,
         "requiredTech": "Economic Imperialism",
         "uniques": ["Destroyed when the city is captured"]
     },
@@ -487,9 +487,31 @@
         "culture": 3,
         "isNationalWonder": true,
         "cost": 412,
-        "maintenance": 0,
         "uniques": ["Only available <if [Grand Mansion] is constructed in all [non-[Puppeted]] cities>", "Cost increases by [30] per owned city"],
         "requiredTech": "Economic Imperialism"
+    },
+    {
+        "name": "Police Station",
+        "cost": 300,
+        "maintenance": 1,
+        "hurryCostModifier": 10,
+        "uniques": ["Only available <when espionage is enabled>", "[-25]% enemy spy effectiveness [in this city]"],
+        "requiredBuilding": "Constabulary",
+        "requiredTech": "Propulsion"
+    },
+    {
+        "name": "National Intelligence Agency",
+        "cost": 412,
+        "culture": 1,
+        "isNationalWonder": true,
+        "uniques": ["Only available <when espionage is enabled>",
+            "New spies start with [1] level(s)",
+            "Promotes all spies [1] time(s)",
+            "Gain an extra spy",
+			"[-15]% enemy spy effectiveness [in this city]",
+			"Only available <if [Constabulary] is constructed in all [non-[Puppeted]] cities>",
+			"Cost increases by [30] per owned city"],
+        "requiredTech": "Propulsion"
     },
     {
         "name": "Stock Exchange",
@@ -617,7 +639,7 @@
     {
         "name": "Tesla Coil",
         "gold": 3,
-        "uniques": ["[+33]% [Science] [in this city]"],
+        "percentStatBonus": {"science": 33},
         "maintenance": 0,
         "cost": 500,
         "hurryCostModifier": 25,
@@ -628,10 +650,10 @@
         "replaces": "Tesla Coil",
         "uniqueTo": "Vedria",
         "gold": 3,
+        "percentStatBonus": {"science": 50},
         "maintenance": 0,
         "cost": 500,
         "hurryCostModifier": 25,
-        "uniques": ["[+50]% [Science] [in this city]"],
         "requiredTech": "Galvanomagnetism"
     },
     {
@@ -747,7 +769,6 @@
 		"culture": 1,
 		"cost": 1250,
 		"greatPersonPoints": {"Great Merchant": 1},
-		"providesFreeBuilding": "Broadcast Tower",
 		"uniques": ["[+1] population [in all cities]", "[+1 Happiness] [in all cities]", "Gain a free [Broadcast Tower] [in all cities]"],
         "requiredTech": "Technocracy",
         "quote" : "'Nothing travels faster than the speed of light with the possible exception of bad news, which obeys its own special laws.' - Douglas Adams"

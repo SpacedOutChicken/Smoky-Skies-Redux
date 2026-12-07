@@ -391,6 +391,7 @@
 		"strength": 50,
 		"cost": 320,
 		"requiredTech": "Economic Imperialism",
+		"uniques": ["Never appears as a Barbarian unit"],
 		"hurryCostModifier": 20,
 		"attackSound": "shot"
 	},
@@ -548,7 +549,7 @@
 		"name": "Great General",
 		"unitType": "Civilian",
 		"uniques": ["Empire enters a [8]-turn Golden Age <by consuming this unit>",
-			"[+15]% Strength bonus for [Military] units within [2] tiles",
+			"[+15]% Strength bonus for [{Military} {Land}] units within [2] tiles",
 			"Can instantly construct a [Citadel] improvement <by consuming this unit>",
 			"Can be earned through combat <for [Land] units>",
 			"Great Person - [War]",
@@ -563,6 +564,7 @@
 		"uniques": [
             // TODO: "[Every adjacent [{Friendly} {Water}] unit] heals [100] HP <by consuming this unit>",
             "[+15]% Strength bonus for [{Military} {Water}] units within [2] tiles",
+			"May Paradrop to [{your} {Coastal} {City center}] tiles up to [25] tiles away <in [City center] tiles>",
 			"Can be earned through combat <for [Water] units>",
             "Is part of Great Person group [Admiral]",
             "Great Person - [War]", "Unbuildable", "Uncapturable"],
