@@ -506,7 +506,8 @@
 			"Stockpiled",
 			"Doesn't generate naturally",
 			"Excluded from map editor",
-			"Cannot be traded"
+			"Cannot be traded",
+			"Not shown on world screen <when [Honourable] Victory is disabled>"
 		]
 	},
 	{
